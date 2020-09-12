@@ -1,0 +1,75 @@
+= Lyra =
+
+
+{|             <!--  Attributes  -->
+! ♣Body !! ♠Grace !! ♥Heart !! ♦Mind
+|-
+! 2 !! 2 !! 4 !! 3
+|-
+! ✚Health !! ⛨Armor !! ⤩Defense
+|-
+! 9 !! 0 !! 11
+|}
+
+{|               <!--  Skills     -->
+|+ '''''Skills''' -- Level : 6''
+|-
+! ❹ || colspan="3" |   <!-- Skill +4 -->
+! colspan="2" | ''#Illusion''
+| colspan="2" | ''--lv 9--''
+| colspan="3" | <!--Spacer-->
+|-
+! ❸ || colspan="2" |   <!-- Skill +3 -->
+! colspan="2" | Empathy
+! colspan="2" | Manipulate
+| colspan="2" | ''--lv 8--''
+| colspan="2" | <!--Spacer-->
+|-
+! ❷ || colspan="1" |   <!-- Skill +2 -->
+! colspan="2" | '''#Distortion''
+! colspan="2" | Finance
+! colspan="2" | Presence
+| colspan="2" | ''--lv 7--''
+| <!--Spacer-->
+|-
+! ❶                    <!-- Skill +1 -->
+! colspan="2" | ''#Earth''
+! colspan="2" | Network
+! colspan="2" | Stealth
+! colspan="2" | Charm
+! colspan="2" | Arcane
+|-
+| colspan="13" |
+|-
+! ⚂Tier⚁ !! T1||9 !! T2||12 !! T3||15 !! T4||18 !! T5||21 
+|}
+
+{|
+|+ '''''Available Mana'''''
+! Illusion !! Distortion !! Earth !! ''[Bracelet]''
+|-
+! 4 !! 2 !! 1 !! 2
+|}
+
+----
+
+=== Weapons ===
+{|
+! Weapon    !! Roll  !! Damage !! Type !! Features !! Info
+|-
+| Straight Sword <br>(2-Handed) || ♣-Fgt || 4(3)<br>5(3) || Melee || [[Versatile]] || T1 Melee Weapon
+|-
+| Dagger    || -♠Fgt || 3(3) || Melee (Close) || [[Throw]](Short) || T0 Close Weapon
+|-
+| Blackclaw || -♠Fgt || 3(♥) || Melee (Close) || [[#Weapons-1|Bleed]](1) ''(+1 Damage vs No Armor Left)'' <br> > Grants Fortune on Ambush with this weapon || T1 Void Dagger
+|}
+
+
+----
+=== Weapons ===
+<blockquote>
+; Versatile
+: The weapon can be used with 1 or 2 hands for different stats
+; Bleed X
+: The weapon deals X additional damage if the target has no Armor remaining
+</blockquote>
