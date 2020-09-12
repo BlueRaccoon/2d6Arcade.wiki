@@ -3,7 +3,8 @@ Brief Home Page Text
 
 
 ***
-##Footnote Example
+
+# Footnote Example
 
 [Buzzword](#fn1) with additional info below
 
