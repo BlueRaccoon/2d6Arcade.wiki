@@ -1,3 +1,36 @@
+
+{|
+|+ Basic '''Channeling''' Spells
+
+| rowspan="2" | T0 
+! rowspan="2" | Centering
+| -- || When taking ♣♠Strain, you may instead spend Channel Mana.
+<br> When spending Channel Mana, you may instead take ♣♠Strain
+|-
+| ◇ || For one roll this round, use Channel in place of ♣, ♠, Athletic, or Endure
+
+|-
+| rowspan="2" | T1
+! rowspan="2" | Ki Guard
+| ◇ || Gain ⛨Armor equal to Tier (up to a max of your Channel skill) <br> '''Enhanced:''' Cast as a ↻Reaction
+|-
+| ◇f || Each turn, on your turn, recover <code>Tier</code> ✚Health. <br> You may also ignore any penalties from Strain less than <code>Tier</code>
+
+|-
+| rowspan="2" | T2
+! rowspan="2" | Ki Step
+| ◇ || '''Dash 2''' ''(Move 2 in a straight line, ignoring Terrain and Reactions.)''<br> If you Close In on a target, gain Advantage on ♣♠ rolls against them this turn.
+|-
+| ◆f || The first time you Move on your turn, Move+1. You can run across liquids, and treat vertical surfaces as [[Difficult Terrain]] ''(Zones which take 2 Movement to leave)''
+<br> '''Enhanced:''' While in Light Armor, as long as you can move, you have Cover
+|}
+
+== 
+
+<hr>
+
+== Basic Actions ==
+
 {|
 |+ '''◆ Actions'''
 
