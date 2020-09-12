@@ -1,6 +1,6 @@
 = Lyra =
 
-
+== Attributes ==
 {|             <!--  Attributes  -->
 ! ♣Body !! ♠Grace !! ♥Heart !! ♦Mind
 |-
@@ -11,6 +11,7 @@
 ! 9 !! 0 !! 11
 |}
 
+== Skills ==
 {|               <!--  Skills     -->
 |+ '''''Skills''' -- Level : 6''
 |-
@@ -48,28 +49,83 @@
 |+ '''''Available Mana'''''
 ! Illusion !! Distortion !! Earth !! ''[Bracelet]''
 |-
-! 4 !! 2 !! 1 !! 2
+! 4 !! 2 !! 1 !! 3
 |}
 
 ----
 
-=== Weapons ===
+== Weapons ==
 {|
 ! Weapon    !! Roll  !! Damage !! Type !! Features !! Info
 |-
 | Straight Sword <br>(2-Handed) || ♣-Fgt || 4(3)<br>5(3) || Melee || [[Versatile]] || T1 Melee Weapon
 |-
-| Dagger    || -♠Fgt || 3(3) || Melee (Close) || [[Throw]](Short) || T0 Close Weapon
+| Dagger    || -♠Fgt || 3(3) || Melee (Close) || [[Throw]](Short) || T1 Close Weapon
 |-
-| Blackclaw || -♠Fgt || 3(♥) || Melee (Close) || [[#Weapons-1|Bleed]](1) ''(+1 Damage vs No Armor Left)'' <br> > Grants Fortune on Ambush with this weapon || T1 Void Dagger
+| Blackclaw || -♠Fgt || 3(♥) || Melee (Close) || [[Bleed]](1) ''(+1 Damage vs No Armor Left)'' <br> > Grants Fortune on Ambush || T2 Void Dagger
 |}
 
+=== Gear ===
+{|
+! Important Suit || T1 Light Armor
+| ⛨0 ; ''Advantage on rolls to look important''
+|-
+! Mana Bracer || T2•Enc Artifact 
+| Stores up to 3 Mana (◆Action to store/retrieve)
+|-
+! Commstone || T3•Scr•Ill Artifact
+| Communication Device that works inside large cities. Allows communication with other 'Synced' commstones, and access to an ''Aethr Network'' for research and communication.
+|}
+
+== Traits ==
+; Grifter
+: Mimic someone you have observed
+: You can use ''Manipulate, Theatrics, Presence, and Charm'' interchangeably against strangers
+; Commander
+: Each round, draw an additional Initiative card. You may replace any ally's card with that one, as long as they can see or hear you.
+; Whisperer
+: Allows communicating with certain types of non-human creatures. You can communicate with and understand said creatures as though you shared a language, you gain a +2 ''[[Specialty]]'' with those creatures, and you can spend time to train them in Skills or Techniques that you know.
+
+=== Techniques ===
+{|
+| ''Stunt'' !! Acquisitions || Enterprise background 
+| ''Navigating complex markets, haggling, and comparing prices are second nature''
+<br> Gain '''Advantage & Fortune''' on a Finance roll to find or purchase items in a large urban market.
+|-
+| ''Stunt'' !! Perfect Sync || Commander technique
+| ''Call out to an ally to grant direction, purpose, and intent''
+<br> Give your Initiative Card to a willing ally, granting them an additional turn (as long as they can see or hear you)
+|-
+| ''Special'' !! Beast Whisper || Whisperer technique
+| You can communicate with Beasts (including most wild animals and nonmagical creatures)
+|-
+| ''Special'' !! Void Whisper || Whisperer technique
+| You can communicate with Void Creatures (including anything native to or spawned from the Void, such as demons, imps, or horrors)
+|}
+
+=== Spells ===
+'''Known Spells:''' Obscura, Dash <br>
+'''Known Schools:''' Illusion 4, Distortion 2, Earth 1
 
 ----
-=== Weapons ===
+=== Research & Training ===
+{|
+! T0 || Research: Wizard Florence Arcanus
+|-
+| 1/6 || Spell: ''Parapet''
+|-
+| 3/6 || Technique: ''Animate Whisperer''
+|}
+----
+==Reference==
 <blockquote>
-; Versatile
-: The weapon can be used with 1 or 2 hands for different stats
 ; Bleed X
 : The weapon deals X additional damage if the target has no Armor remaining
+; Throw (Range)
+: The weapon can be thrown as a Ranged Weapon using the Aim skill
+; Versatile
+: The weapon can be used with 1 or 2 hands for different stats
+----
+; Specialty
+: When you have a Specialty, on any rolls related to the given topic, you can treat your Skill as +2 (even if you don't have a relevant skill)
 </blockquote>
