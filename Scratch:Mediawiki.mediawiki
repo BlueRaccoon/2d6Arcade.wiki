@@ -1,0 +1,36 @@
+{|
+|+ '''◆ Actions'''
+
+! Unarmed Strike
+| align="center" | '''+6''' <br> <code>♣♠Athletic</code> <br> ''vs [[⤩Defense]]''
+| align="center" | [[Melee]] Attack<br> ''(Close)''
+| Deal <code>2(2)</code> Damage to a target in [[Close Quarters]]
+
+|-
+! Throw Something
+| align="center" | '''+3''' <br> <code>♣Aim</code> <br>''vs [[Distance]]''
+| align="center" | [[Ranged]] Attack <br> ''(Short)''
+| Throw an improvised object in hand.
+<br> ''(Short Range: Hit a target <code>Tier-1</code> zones away)''
+
+|-
+! rowspan=4 align="center" | Brawl
+| rowspan=4 align="center" | '''+6'''<br> Opposed <code>♣♠Athletic</code>
+| rowspan=4 align="center" | [[Brawl]] Attack <br>
+| '''Pummel :'''<br> Deal <code>2(2)+Tier</code> Damage
+|- 
+| '''Grab :'''<br> [[Grab]] a target to prevent them from moving
+|-
+| '''Trip :'''<br> [[Knock Down]] a target
+|- 
+| '''Throw :'''<br> [[Push]] a target, forcing <code>Move1</code> on them
+
+|-
+! Recoup 
+| align="center"| Special || ---
+| Pull back to take a breath;
+<br> Recover '''3 ✚Health'''
+<br> ''Not usable if Focusing or in Close Quarters''
+<br> ''Does not recover Strain or Injury''
+
+|}
