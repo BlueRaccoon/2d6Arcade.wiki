@@ -1,0 +1,70 @@
+
+== Dash ==
+<blockquote> Tier 1 • Common Spell </blockquote>
+
+Dash, Jump, or Fly short distances. An invaluable tool for scouts and skirmishers.
+{|
+
+| 🌪️ !! Wind Dash || align="right" | Tier 1 • Dash • Air
+|-
+! ◇ ||colspan="2"|
+A great gust of wind moves you or a willing ally in your Zone. [[Fly]] 2, gain [[Cover]] this round.
+<br> '''Enhanced:''' Glide - During your turn, you only fall up to ~3m. This allows you to leap great chasms, or glide long distances with repeat casting.
+<blockquote> Fly X: Move X in a straight line through the air, ignoring Terrain and Reactions. </blockquote>
+|-
+
+| ☄️ !! Rocket Jump || align="right" | Tier 1 • Dash • Artillery
+|-
+! ◆ ||colspan="2"|
+Make an explosion to launch yourself or a target in your Zone. [[Fly]] 2 ''(ignore Terrain and Reaction)''.
+<br> Unwilling targets Save with ♣♠Athletics vs Tier. Targets who Save can choose not to move, or can fly in a direction of their choice.
+<br> Everyone in that zone (except the target) rolls <code>♣Endure vs Tier</code> or takes [[KnockDown]] and 1d6/Tier Crush damage (Larger targets have Advantage to save)
+<blockquote> Fly X: Move X in a straight line through the air, ignoring Terrain and Reactions. </blockquote>
+|-
+
+| 💖 !! Force Dash || align="right" | Tier 1 • Dash • Channel
+|-
+! ◇ ||colspan="2"|
+Empower your legs, sprinting or leaping great distances. Move Tier+1, ignoring Terrain.
+If you have a target Grabbed (or if you are grabbed), they roll ♣Athletics vs Spell Roll or move with you.
+If you Close In on a target, make a Brawl Attack against them using your Spell Roll.
+|-
+
+| 🌌 !! Slipstream || align="right" | Tier 1 • Dash • Distortion
+|-
+! ◇  (↻) ||colspan="2"|
+Slip through an invisible curtain, warping to a place you can see ([[Range|Medium Range]]). This does not count as a Move Action, but can't be performed if Grabbed, Restrained, or otherwise unable to move.
+<br> '''Enhanced :''' Cast as a ↻Reaction to evade an attack - if your Spell Roll is higher than the Attack Roll, you escape unscathed.
+<blockquote> Range is based on Spell Roll -- target can be Tier-1 zones away </blockquote>
+|-
+
+| 🗻 !! Catapult || align="right" | Tier 1 • Dash • Earth
+|-
+! ◆ || colspan="3" |
+A sudden erruption of earth launches a target into the air ([[Range|Short Range]]). [[Fly]] 2, and leave Difficult Terrain and Cover in the area. Target must be standing on Earth.
+<br> Unwilling targets Save (♣♠Athletic vs Spell Roll). Targets who Save can choose not to move, or can fly in a direction of their choice.
+<br> <b> Enhanced: </b> Launch up to 2 additional targets in range
+<blockquote>
+Fly X: Move X in a straight line through the air, ignoring Terrain and Reactions.
+<br>Range based on Spell Roll; at Short Range, target can be Tier-1 zones away
+</blockquote>
+|-
+
+| 💫 !! Mirror Step || align="right" | Tier 1 • Dash • Illusion
+|-
+! ◇ || colspan="3" |
+An illusory copy of yourself sprints off, taking [[Move]] 2. The illusion causes Free Attacks and triggers traps. The illusion only lasts until the end of your turn.
+<br>Enemies with Extrasense or other enhanced senses can Save (♠♦Perception vs Tier) to recognize and ignore the illusion.
+<br><b>Enhanced:</b> The illusion makes a Melee Attack at the end of its run, dealing Tier(Skill) Pain damage, using your Spell Roll as its attack.
+|-
+
+|}
+
+<blockquote>
+; Cover
+; Fly X
+; Knock Down
+; Range
+</blockquote>
+
+  🌪️ 💨 🌬️ | ⛰️ 🗻 🗿 | 🔥 | ⚡ | 💥 🎇 ✨ ☄️ 🔮 🧿 🧨 🔭 🌌 🕳️ 🌀 | 💓 💖 💪 | 💫 🧠 🎆
