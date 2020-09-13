@@ -1,0 +1,38 @@
+{|
+| Air || Earth || Fire || Ice || Lightning || Water
+|-
+| Artillery || Distortion || || Enchant || Solidics || Transmutation || Void
+|-
+| Anima || Benediction || Channel || Illusion || Scry || Spirit
+|}
+
+= Dash =
+'''Tier 1 • Common Spell'''
+<blockquote>Dash, jump, or fly a short distance. And invaluable spell for scouts and skirmishers.</blockquote>
+
+{|
+! Variant !! Tier !! School !! Action !! Effect
+|-
+
+! Wind Dash !! T1 <br> Dash !! Air
+! ◇ || A great gust of wind moves you or a willing ally in your Zone. [[Fly]] 2 ''(ignore Terrain and Reaction)'', gain [[Cover]] this round.
+<br> '''Enhanced:''' Glide - you only fall about 3m at the end of your turn, allowing you to leap great chasms.
+|-
+
+! Rocket Jump !! T1<br>Dash !! Artillery
+! ◆ || Make an explosion to launch yourself or another target in your Zone. [[Fly]] 2 ''(ignore Terrain and Reaction)'', and everyone in your zone except the target rolls <code>♣Endure vs Tier</code> or takes [[Push]] 1, [[KnockDown]] and takes 1d6/Tier Crush damage (ADV for larger targets)
+|-
+
+! Force Dash !! T1<br>Dash !! Channel
+! ◇ || Empower your legs, sprinting or leaping great distances. Move <code>Tier+1</code>, ignoring Terrain.
+<br>If you have a target Grabbed (or if you are grabbed), they roll ♣Athletics vs Spell Roll or move with you.
+<br> If you Close In on a target, make a Brawl Attack against them using your Spell Roll.
+|-
+
+! Slipstream !! T1<br>Dash !! Distortion
+! ◆ || Slip through a portal, warping to a place you can see ([[Range|Medium Range]]; ''Range is based on Spell Roll; 1 area per Tier, roughly 5m'')
+
+
+|}
+
+----
