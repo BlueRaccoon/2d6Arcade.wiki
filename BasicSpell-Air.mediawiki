@@ -1,0 +1,153 @@
+= Air Magic =
+
+== Basic Spells ==
+All player characters gain access to the list of Basic Spells when gaining ''Air'' as a Skill.
+
+Elementals and other natural creatures only gain access to Basic Spells if specified in their Abilities.
+
+=== Gust ===
+<!--   Tier 0   -->
+{|
+| 🌪️ !! Gust || align="right" | Tier 0 • Basic • Air
+|-
+! ◇ ||colspan="2"|
+Control wind in a space you can see, creating a gust of wind in a direction of your choice. The wind can disperse clouds or mist, move lightweight objects, and otherwise behave as normal wind.
+|-
+| colspan="3" |
+|-
+! ↻ ||colspan="2"|
+While Guarding, in place of a Free Attack, you can whip winds around yourself to deflect a Ranged Attack. If your Spell Roll exceeds the Ranged Attack roll, you can re-direct the attack somewhere else in the same area (including against a new target).
+|}
+
+=== Windsweep ===
+<!--   Tier 1   -->
+{|
+| 🌪️ !! Windsweep || align="right" | Tier 1 • Basic • Air
+|-
+! ◆ ||colspan="2"|
+A powerful blast of air blasts into an area ([[Range|Medium Range]]). All Medium or smaller targets in an area roll ♣♠Athletic vs Spell Roll, or take [[Push]] 1/Tier.
+<br> If there are obstacles or walls in the area, targets can be slammed into them for Air(Tier) damage instead of Moving them.
+<br><b> Enhanced : </b> Affect a Large Area (All zones connected to target zone)
+<blockquote>
+<b>Push X :</b> Target is forced to take X Move Actions. If in Difficult Terrain, target is first Knocked Down and takes 2 Fall Damage per Move. In Areas with Hazards, target can be pushed into them.
+<br><b>Medium Range :</b> based on Spell Roll; target can be Tier zones away
+</blockquote>
+|}
+
+=== Tailwind ===
+<!--   Tier 2   -->
+{|
+| 🌪️ !! Tailwind || align="right" | Tier 2 • Basic • Air
+|-
+! ◆f ||colspan="2"|
+Float slightly above the ground on a cushion of air. While you maintain focus:
+* At the start of your turn, you may Move 1 for free
+* You can leap great heights (roughly 5m)
+* Resist <code>Air+Tier</code> Fall or Collision Damage
+* Add your Air skill to any rolls for avoiding Traps or Hazards while moving
+|-
+| colspan="3" |
+|-
+! ↻ ||colspan="2"|
+Form a protective cushion of air, protecting allies from Fall or Collision damage this round. You can prevent up to <code>Air+1d6/Tier</code> damage spread across any number of allies that you can see.
+|}
+
+=== Blisterwind ===
+<!--   Tier 3   -->
+{|
+| 🌪️ !! Blisterwind || align="right" | Tier 3 • Basic • Air
+|-
+! ◆ || colspan="2" |
+Create a violently whipping sphere of wind ([[Medium Range]]). As a Burst Attack, deal <code>Air+1d6/Tier</code> Buffeting damage.
+<br> Targets failing a T2 Save take [[Push]] Tier and are Knocked Down.
+<br> If there are obstacles or walls in the area, targets can be slammed into them for Air(Tier) damage instead of Moving them.
+
+<blockquote>
+<b>Burst Attack :</b> Targets in the area roll <code>♣Endure</code>, reducing damage taken by 1/2 of their total roll (rounded down). Cover reduces the damage by an additional 3.
+<br><b>Push X :</b> Target is forced to take X Move Actions. If in Difficult Terrain, target is first Knocked Down and takes 2 Fall Damage per Move. In Areas with Hazards, target can be pushed into them.
+<br><b>Medium Range :</b> based on Spell Roll; target can be Tier zones away
+</blockquote>
+|}
+
+=== Galeforce ===
+<!--   Tier 4   -->
+{|
+| 🌪️ !! Galeforce || align="right" | Tier 4 • Basic • Air
+|-
+! ◆◇f || colspan="2" |
+A massive swirl of whipping wind surrounds you. While maintaining focus:
+* You can Fly at great speed. Ignore Terrain, and whenever you move, move twice that much.
+* You can cast Windsweep as a ◇Minor Action
+* When you Push, you may also deal 1d6 Buffeting damage. You can Push larger targets (up to Size=Tier)
+* Whipping winds grant you Cover
+* Everything in your Zone takes 1d6 Buffeting damage at the start of your turn.
+At the start of your turn, you must spend 1 Mana or take 1 Strain to maintain this effect.
+|}
+
+=== Tornado ===
+<!--   Tier 5   -->
+{|
+| 🌪️ !! Tornado || align="right" | Tier 5 • Basic • Air
+|-
+! ◆◇ || colspan="2" |
+Begin forming a focus of swirling winds in a location you can see (the location must be outdoors and on level ground). You can take no other action besides focusing on the tornado for the next 2 turns. At the start of your 3rd turn, you summon the Tornado, and take 1d6 points of Strain.
+<br><br> ''Tornadoes are massive, destructive phenomena. See the [[BasicSpell-Air:Tornadoes|Tornado]] section for more information.''
+
+* The area around the tornado is Difficult Terrain. 
+* Creatures in contact with the tornado take 2d6 Buffeting Damage and Save <code> ♣Athletics/Endure T3 </code> or become swept up in the tornado. They take 1d6 Suffocation and 1d6 Buffeting damage on their turns, and are suspended in the tornado (considered 'Restrained'). They must succeed a T3 ♣♠Athletics save to fight free, but then also must have some way to escape the area of the tornado.
+
+|}
+
+----
+
+
+== Tornados ==
+
+Exhaustive Spell : Upon casting, you take 1d6 Strain
+
+Charging Spell : This spell takes multiple rounds to cast. Once you begin casting this spell, you can take no other action besides focusing on it until it is cast. Taking any damage forces you to make a T2 ♥♦Will Save.
+
+The tornado can only be summoned outdoors in contact with the ground. It occupies a Large Area, (reaching from ground to sky), with blistering winds that affect a 200m area around it (roughly the size of two city blocks).
+
+Once called, the tornado remains for 2d6 minutes, and travels chaotically across the ground.
+
+===	Windzone	===
+The area affected by the Tornado's wind counts as Difficult Terrain. All creatures inside of it each round are Knocked Down and Pulled by 2 unless they succeed a ♣♠Athletic/Endure save of esscalating difficulty (T1 on the outskirts, T3 when within a few zones of the tornado)
+
+
+=== In the Tornado	===
+On making contact with the tornado, Large and smaller creatures are lifted into the air and count as Restrained. They take 1d6 Suffocation and 1d6 Buffeting damage at the start of their turns, and must succeed a T3 ♣♠Athletics check to be ejected from the tornado (Potentially taking Fall or Collision damage)
+
+For Giant and Colossal Creatures, the Tornado instead attempts to Grab them as a Brawl Attack (+10 Brawling Bonus) at the end of each round, dealing 2d6 Buffeting and 2d6 Suffocation damage at the end of the round if the target is Grabbed.
+
+
+
+=== Debris and Destruction ===
+
+Structures in contact with the tornado take 6+3d6(Siege) damage at the end of each round. Large or smaller unattended objects within 10m of the tornado are immediately lifted into it.
+
+Whenever an object is destroyed by the tornado or lifted into it, it adds Debris to the tornado, causing it to deal Buffeting damage over its affected area each round.
+* Clusters of Small or Medium Objects add 1 point of Debris
+* Large Objects (carts, sheds, small trees) add 2 points
+* Giant Objects (buildings, ships) add 3 points
+* Colossal Objects add 4 Points (for each 'Injury' taken)
+Only count the largest object destroyed or gathered during a round.
+
+At the start of each round, the tornado makes a Burst Attack across its entire affected area, dealing 1d6 Buffeting damage per point of Debris (to a max of 6d6). It then loses 1 point of Debris.
+
+
+----
+
+<blockquote>
+=== Focus Spells ===
+Spells marked with 'f' have ongoing effects that require Focus to maintain.
+* You can dismiss a Focused effect at will
+* While Focusing, you can not Rest or use [◆Recoup]
+* To focus on multiple effects, when adding a new effect you must succeed a ♦Will Save against the number of effects already held
+* When Injured or Disrupted, you must succeed a ♥Will Save (T1+number of Effects) or lose your Focus
+* Focusing on an effect for hours at a time may require a ♥♦Will Save to avoid taking Strain (GM Discretion based on circumstance)
+</blockquote>
+
+----
+
+  🌪️ 💨 🌬️ | ⛰️ 🗻 🗿 | 🔥 | ⚡ | 💥 🎇 ✨ ☄️ 🔮 🧿 🧨 🔭 🌌 🕳️ 🌀 | 💓 💖 💪 | 💫 🧠 🎆
