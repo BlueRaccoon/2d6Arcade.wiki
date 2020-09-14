@@ -91,15 +91,10 @@ At the start of your turn, you must spend 1 Mana or take 1 Strain to maintain th
 |-
 ! ◆◇ || colspan="2" |
 Begin forming a focus of swirling winds in a location you can see (the location must be outdoors and on level ground). You can take no other action besides focusing on the tornado for the next 2 turns. At the start of your 3rd turn, you summon the Tornado, and take 1d6 points of Strain.
-<br><br> ''Tornadoes are massive, destructive phenomena. See the [[BasicSpell-Air:Tornadoes|Tornado]] section for more information.''
-
-* The area around the tornado is Difficult Terrain. 
-* Creatures in contact with the tornado take 2d6 Buffeting Damage and Save <code> ♣Athletics/Endure T3 </code> or become swept up in the tornado. They take 1d6 Suffocation and 1d6 Buffeting damage on their turns, and are suspended in the tornado (considered 'Restrained'). They must succeed a T3 ♣♠Athletics save to fight free, but then also must have some way to escape the area of the tornado.
-
+<br><br> ''Tornadoes are massive, destructive phenomena. See the Tornado section for more information.''
 |}
 
 ----
-
 
 == Tornados ==
 
