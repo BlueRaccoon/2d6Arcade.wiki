@@ -1,4 +1,3 @@
-
 == Dash ==
 <blockquote> Tier 1 • Common Spell </blockquote>
 
