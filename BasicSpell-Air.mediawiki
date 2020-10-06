@@ -58,12 +58,12 @@ Form a protective cushion of air, protecting allies from Fall or Collision damag
 | 🌪️ !! Blisterwind || align="right" | Tier 3 • Basic • Air
 |-
 ! ◆ || colspan="2" |
-Create a violently whipping sphere of wind ([[Medium Range]]). As a Burst Attack, deal <code>Air+1d6/Tier</code> Buffeting damage.
+Create a violently whipping sphere of wind ([[Medium Range]]). As a Burst Attack, deal <code>1d6/Tier</code> Buffeting damage.
 <br> Targets failing a T2 Save take [[Push]] Tier and are Knocked Down.
 <br> If there are obstacles or walls in the area, targets can be slammed into them for Air(Tier) damage instead of Moving them.
 
 <blockquote>
-<b>Burst Attack :</b> Targets in the area roll <code>♣Endure</code>, reducing damage taken by 1/2 of their total roll (rounded down). Cover reduces the damage by an additional 3.
+<b>Burst Attack :</b> Targets in the area take damage, reduced by their <code>♣Body+Perception</code>. Cover grants a free point of Armor against the attack, reducing the damage by an additional 3.
 <br><b>Push X :</b> Target is forced to take X Move Actions. If in Difficult Terrain, target is first Knocked Down and takes 2 Fall Damage per Move. In Areas with Hazards, target can be pushed into them.
 <br><b>Medium Range :</b> based on Spell Roll; target can be Tier zones away
 </blockquote>
